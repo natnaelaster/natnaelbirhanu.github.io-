@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>natnael data analysis portfolio</title>
+	<style>
+		:root{--gap:0}
+		html,body{height:100%;}
+		body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:0;background:#f5f7fb}
+		/* each section fills the viewport and columns are horizontal, sharing full width */
+		.section{display:flex;gap:var(--gap);height:100vh;width:100vw}
+		/* make the two inner divs share the full screen horizontally with a 3:2 ratio */
+		.col-25{flex:2;background:rgb(9, 123, 1);color:#fff;padding:60px 24px 24px;border-radius:10px;box-shadow:none;min-height:100vh;order:-1;display:flex;flex-direction:column;align-items:center}
+		.col-25 img.profile{width:200px;height:200px;object-fit:cover;border-radius:50%;margin-bottom:16px;color:#fff;display:block}
+		.col-75{flex:5;background:#fff;padding:16px;border-radius:0;box-shadow:none;min-height:100vh}
+		.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,2fr));gap:8px;margin-top:30px}
+		.card{background:#f8fafc;border:1px solid rgba(255,255,255,.3);border-radius:12px;padding:18px;box-shadow:0 1px 4px rgba(15,23,42,.08);min-height:280px;background-size:cover;background-position:center;position:relative;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;}
+		.card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.15),rgba(15,23,42,.85));border-radius:12px;}
+		.card h3,.card p{position:relative;z-index:1;}
+		.card h3{margin:0 0 8px;font-size:18px;text-shadow:0 1px 8px rgba(0,0,0,.6);}
+		.card p{margin:0;font-size:14px;line-height:1.5;color:rgba(255,255,255,.95);text-shadow:0 1px 8px rgba(0,0,0,.5);}
+		.card-actions{display:flex;gap:10px;opacity:0;transform:translateY(8px);transition:opacity .2s ease,transform .2s ease;position:relative;z-index:1;margin-top:14px;}
+		.card:hover .card-actions{opacity:1;transform:translateY(0);}
+		.card-action-btn{display:inline-flex;align-items:center;justify-content:center;padding:8px 12px;border-radius:999px;background:transparent;border:1px solid rgba(255,255,255,.9);
+		color:#fff;text-decoration:none;font-weight:600;font-size:13px;box-shadow:0 2px 8px rgba(15,23,42,.12);}
+		.project1{background-image:url('\\assets\\Screenshot (16).png');}
+		.project2{background-image:url('\\assets\\Screenshot (17).png');}
+		.project3{background-image:url('\\assets\\Screenshot (18).png');}
+		.project4{background-image:url('https://images.unsplash.com/photo-1496317899792-9d7dbcd928a1?auto=format&fit=crop&w=800&q=80');}
+		.cert1{background-image:url('https://images.unsplash.com/photo-1498079022511-d15614cb1c02?auto=format&fit=crop&w=800&q=80');}
+		.cert2{background-image:url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80');}
+		.cert3{background-image:url('\\ass\udacity-logo-631x473.jpg');}
+
+		h2{margin:0 0 8px 0;font-size:18px}
+		p{margin:0}
+	</style>
+</head>
+<body>
+	
+	<section class="section">
+		<div class="col-75">
+			<h2>Projects</h2>
+			<div class="grid">
+				<div class="card project1">
+					<h3>Project 1</h3>
+					<p>E-Commerce Sales dashboard with interactive charts and trend analysis.</p>
+					<div class="card-actions">
+						<a href="https://github.com/yourusername/project1" target="_blank" rel="noopener noreferrer" class="card-action-btn">GitHub</a>
+						<a href="https://yourdashboard.com/project1" target="_blank" rel="noopener noreferrer" class="card-action-btn">Dashboard</a>
+					</div>
+				</div>
+				<div class="card project2">
+					<h3>Project 2</h3>
+					<p>Customer segmentation using RFM and clustering methods.</p>
+					<div class="card-actions">
+						<a href="https://github.com/yourusername/project2" target="_blank" rel="noopener noreferrer" class="card-action-btn">GitHub</a>
+						<a href="https://yourdashboard.com/project2" target="_blank" rel="noopener noreferrer" class="card-action-btn">Dashboard</a>
+					</div>
+				</div>
+				<div class="card project3">
+					<h3>Project 3</h3>
+					<p>Inventory forecasting model for improved stock decisions.</p>
+					<div class="card-actions">
+						<a href="https://github.com/yourusername/project3" target="_blank" rel="noopener noreferrer" class="card-action-btn">GitHub</a>
+						<a href="https://yourdashboard.com/project3" target="_blank" rel="noopener noreferrer" class="card-action-btn">Dashboard</a>
+					</div>
+				</div>
+				<div class="card project4">
+					<h3>Project 4</h3>
+					<p>Product performance analysis with KPI tracking and insights.</p>
+					<div class="card-actions">
+						<a href="https://github.com/yourusername/project4" target="_blank" rel="noopener noreferrer" class="card-action-btn">GitHub</a>
+						<a href="https://yourdashboard.com/project4" target="_blank" rel="noopener noreferrer" class="card-action-btn">Dashboard</a>
+					</div>
+				</div>
+			</div>
+			<h2>Certificates</h2>
+			<div class="grid">
+				<div class="card cert1">
+					<h3>Certificate 1</h3>
+					<p>Data analysis and visualization certification.</p>
+				</div>
+				<div class="card cert2">
+					<h3>Certificate 2</h3>
+					<p>SQL and database analytics certification.</p>
+				</div>
+				<div class="card cert3">
+					<h3>Certificate 3</h3>
+					<p>Machine learning and predictive modeling certification.</p>
+				</div>
+			</div>
+		</div>
+		<div class="col-25">
+			<img class="profile" src="\\assets\\udacity-logo-631x473.jpg" alt="Profile">
+			<h2>About me</h2>
+			<p>IAbout Me
+Data analyst with a proven track record of turning real business data into actionable insight across sales, customer segmentation, product performance, inventory forecasting, healthcare cost prediction, and CRM analytics. I combine strong analytical thinking, hands-on Python and SQL experience, and clean presentation to help teams make smarter decisions.
+
+Delivered sales dashboard and performance analysis using real e-commerce data
+Built customer segmentation models and RFM analysis to identify high-value audiences
+Analyzed product and inventory trends to improve forecasting and optimize stock
+Developed regression-based cost
+            </p>
+		</div>
+	</section>
+</body>
+</html>
