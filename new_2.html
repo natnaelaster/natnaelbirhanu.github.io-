@@ -49,25 +49,55 @@
 		}
 		.card-actions{display:flex;gap:10px;opacity:0;transform:translateY(8px);transition:opacity .2s ease,transform .2s ease;position:relative;z-index:1;margin-top:14px;}
 		.card:hover .card-actions{opacity:1;transform:translateY(0);}
+		.card-pdf-bg{position:absolute;inset:0;width:100%;height:100%;opacity:.22;pointer-events:none;z-index:0;}
+		.card > *:not(.card-pdf-bg){position:relative;z-index:1;}
 		.card-action-btn{display:inline-flex;align-items:center;justify-content:center;padding:8px 12px;border-radius:999px;background:transparent;border:1px solid rgba(255,255,255,.9);
 		color:#fff;text-decoration:none;font-weight:600;font-size:13px;box-shadow:0 2px 8px rgba(15,23,42,.12);}
 		.project1{background-image:url('\\assets\\Screenshot (16).png');}
 		.project2{background-image:url('\\assets\\Screenshot (17).png');}
 		.project3{background-image:url('\\assets\\Screenshot (18).png');}
 		.project4{background-image:url(https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=400&h=200&fit=crop);}
-		.cert1{background:linear-gradient(135deg,#334155,#1e293b);}
-		.cert2{background:linear-gradient(135deg,#1d4ed8,#0f172a);}
-		.cert3{background:linear-gradient(135deg,#475569,#0f172a);}
+		.cert1{background-image:url('\\assets\\926_tata.jpg');}
+		.cert2{background-image:url('\\assets\\1594150827417.jpeg');}
+		.cert3{background-image:url('assets/udacity-logo-631x473.jpg');}
 
 		h2{margin:0 0 8px 0;font-size:18px}
 		p{margin:0}
+
+		.pro_title, 
+		.cer_title{
+			border-radius: 10px;
+			color: rgb(9, 123, 1);
+			margin-top: 40px;
+			background-color: rgb(255, 255, 255);
+			border: 1px solid rgb(9, 123, 1);
+			padding: 5px;
+
+		}
+		.contact-icon {
+			background: rgb(255, 255, 255);
+			border: 1px solid rgb(112, 2, 2);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: rgb(14, 165, 24);
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+		}
+
 	</style>
 </head>
 <body>
 	
 	<section class="section">
 		<div class="col-75">
-			<h2>Projects</h2>
+			<div class="pro_title">
+			<h2>PROJECTS</h2>
+			</div>
 			<div class="grid">
 				<div class="card project1">
 					<h3>Project 1</h3>
@@ -102,41 +132,55 @@
 					</div>
 				</div>
 			</div>
-			<h2>Certificates</h2>
+
+			<div class="cer_title">
+			<h2>CERTIFICATES</h2>
+			</div>
 			<div class="grid">
 				<div class="card cert1">
+					<object class="card-pdf-bg" data="assets/certificate1.pdf" type="application/pdf"></object>
 					<h3>Certificate 1</h3>
 					<p>Data analysis and visualization certification.</p>
 					<div class="card-actions">
-						<a href="\assets\certificate1.pdf" target="_blank" rel="noopener noreferrer" class="card-action-btn">View PDF</a>
+						<a href="assets/Forage_TATA_Data_Visualization_Certificate.pdf" target="_blank" rel="noopener noreferrer" class="card-action-btn">View PDF</a>
 					</div>
 				</div>
 				<div class="card cert2">
+					<object class="card-pdf-bg" data="assets/certificate2.pdf" type="application/pdf"></object>
 					<h3>Certificate 2</h3>
 					<p>SQL and database analytics certification.</p>
 					<div class="card-actions">
-						<a href="\assets\certificate2.pdf" target="_blank" rel="noopener noreferrer" class="card-action-btn">View PDF</a>
+						<a href="assets/dollite_completion_certificate.pdf" target="_blank" rel="noopener noreferrer" class="card-action-btn">View PDF</a>
 					</div>
 				</div>
 				<div class="card cert3">
+					<object class="card-pdf-bg" data="assets/certificate3.pdf" type="application/pdf"></object>
 					<h3>Certificate 3</h3>
-					<p>Machine learning and predictive modeling certification.</p>
+					<p>Data Analysis Fendamentals by UDACITY</p>
 					<div class="card-actions">
-						<a href="\assets\certificate3.pdf" target="_blank" rel="noopener noreferrer" class="card-action-btn">View PDF</a>
+						<a href="assets/udacity data analysis  certeficate.PDF" target="_blank" rel="noopener noreferrer" class="card-action-btn">View PDF</a>
 					</div>
 				</div>
 			</div>
 		</div>
 		<div class="col-25">
 			<img class="profile" src="\assets\photo_2025-10-22_06-11-39.jpg" alt="Profile">
-			<h2>About me</h2>
-			<p>IAbout Me
-Data analyst with a proven track record of turning real business data into actionable insight across sales, customer segmentation, product performance, inventory forecasting, healthcare cost prediction, and CRM analytics. I combine strong analytical thinking, hands-on Python and SQL experience, and clean presentation to help teams make smarter decisions.
 
-Delivered sales dashboard and performance analysis using real e-commerce data
-Built customer segmentation models and RFM analysis to identify high-value audiences
-Analyzed product and inventory trends to improve forecasting and optimize stock
-Developed regression-based cost
+			<div class="contact-icon-div">
+                <a href="mailto:natnaelaster42@gmail.com" class="contact-icon"></a>
+                <a href="tel:+251984802077" class="contact-icon"></a>
+                <a href="https://www.linkedin.com/in/natnael-birhanu-9647b7363" class="contact-icon"></a>
+                <a href="https://github.com/natnaelaster" class="contact-icon"></a>
+                <a href="https://public.tableau.com/app/profile/natnael.birhanu/vizzes" class="contact-icon"></a>
+            </div>
+			<h2>About me</h2>
+			<p> Data analyst with a proven track record of turning real business</n> data into actionable insight across sales,</n> customer segmentation, product performance, inventory forecasting, healthcare cost prediction, and CRM analytics. I combine strong analytical thinking, hands-on Python and SQL experience, 
+				and clean presentation to help teams make smarter decisions.
+				Delivered sales dashboard and performance analysis using </n>real e-commerce data
+				Built customer segmentation models and RFM analysis to</n> identify high-value audiences
+				Analyzed product and inventory trends to improve forecasting </n>and optimize stock
+				Developed regression-based cost
+
             </p>
 		</div>
 	</section>
