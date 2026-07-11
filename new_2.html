@@ -11,13 +11,13 @@
 		/* each section fills the viewport and columns are horizontal, sharing full width */
 		.section{display:flex;gap:var(--gap);height:100vh;width:100vw}
 		/* make the two inner divs share the full screen horizontally with a 3:2 ratio */
-		.col-25{flex:2;background:rgb(9, 123, 1);color:#fff;padding:60px 24px 24px;border-radius:10px;box-shadow:none;min-height:100vh;order:-1;display:flex;flex-direction:column;align-items:center}
+		.col-25{flex:2;background:rgb(9, 123, 1);color:#fff;padding:60px 24px 24px;border-radius:10px;box-shadow:none;min-height:135vh;order:-1;display:flex;flex-direction:column;align-items:center}
 		.col-25 img.profile{width:200px;height:200px;object-fit:cover;border-radius:50%;margin-bottom:16px;color:#fff;display:block}
 		.col-75{flex:5;background:#fff;padding:16px;border-radius:0;box-shadow:none;min-height:100vh}
 		.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,2fr));gap:8px;margin-top:30px}
 		.card{background:#f8fafc;border:1px solid rgba(255,255,255,.3);border-radius:12px;padding:18px;box-shadow:0 1px 4px rgba(15,23,42,.08);min-height:280px;background-size:cover;background-position:center;position:relative;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;}
 		.card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.15),rgba(15,23,42,.85));border-radius:12px;}
-.card h3 {
+		.card h3 {
 			position: relative;
 			z-index: 1;
 			opacity: 0;
@@ -68,26 +68,44 @@
 		.cer_title{
 			border-radius: 10px;
 			color: rgb(9, 123, 1);
-			margin-top: 40px;
+			margin-top: 0px;
 			background-color: rgb(255, 255, 255);
 			border: 1px solid rgb(9, 123, 1);
 			padding: 5px;
 
 		}
-		.contact-icon {
-			background: rgb(255, 255, 255);
-			border: 1px solid rgb(112, 2, 2);
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: rgb(14, 165, 24);
-            font-size: 1.3rem;
-            transition: all 0.3s ease;
-            text-decoration: none;
+		.cer_title{
+			margin-top: 10px;
 		}
+
+		.contact-icon-div {
+			display: flex;
+			flex-direction: row;
+			justify-content: center;
+			align-items: center;
+			margin-bottom: 20px;
+			background-color: rgb(255, 255, 255);
+			padding: 10px;
+			height: 40px;
+			width: 80%;
+			border-radius: 20px;
+		}
+		.fas fa-envelope,
+		.fas fa-phone,
+		.fab fa-linkedin,
+		.fab fa-github,
+		.fas fa-chart-bar {
+			color: rgb(9, 123, 1);
+			font-size: 20px;
+			margin: 0 10px;
+			border: 10px solid rgb(9, 123, 1);
+		}
+		.contact-icon {
+			color: rgb(9, 123, 1);
+			font-size: 20px;
+			border: 10px solid rgb(9, 123, 1);
+		}
+		
 
 	</style>
 </head>
@@ -166,18 +184,18 @@
 		<div class="col-25">
 			<img class="profile" src="\assets\photo_2025-10-22_06-11-39.jpg" alt="Profile">
 
-			<div class="contact-icon-div">
-                <a href="mailto:natnaelaster42@gmail.com" class="contact-icon"></a>
-                <a href="tel:+251984802077" class="contact-icon"></a>
-                <a href="https://www.linkedin.com/in/natnael-birhanu-9647b7363" class="contact-icon"></a>
-                <a href="https://github.com/natnaelaster" class="contact-icon"></a>
-                <a href="https://public.tableau.com/app/profile/natnael.birhanu/vizzes" class="contact-icon"></a>
+			<div class="contact-icon-div">                
+                <a href="mailto:natnaelaster42@gmail.com" class="contact-icon"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+251984802077" class="contact-icon"><i class="fas fa-phone"></i></a>
+                <a href="https://www.linkedin.com/in/natnael-birhanu-9647b7363" class="contact-icon"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/natnaelaster" class="contact-icon"><i class="fab fa-github"></i></a>
+                <a href="https://public.tableau.com/app/profile/natnael.birhanu/vizzes" class="contact-icon"><i class="fas fa-chart-bar"></i></a>
             </div>
 			<h2>About me</h2>
 			<p> Data analyst with a proven track record of turning real business</n> data into actionable insight across sales,</n> customer segmentation, product performance, inventory forecasting, healthcare cost prediction, and CRM analytics. I combine strong analytical thinking, hands-on Python and SQL experience, 
 				and clean presentation to help teams make smarter decisions.
-				Delivered sales dashboard and performance analysis using </n>real e-commerce data
-				Built customer segmentation models and RFM analysis to</n> identify high-value audiences
+			<p>	Delivered sales dashboard and performance analysis using </n>real e-commerce data
+				Built customer segmentation models and RFM analysis to identify high-value audiences</p>
 				Analyzed product and inventory trends to improve forecasting </n>and optimize stock
 				Developed regression-based cost
 
@@ -186,3 +204,5 @@
 	</section>
 </body>
 </html>
+
+            
