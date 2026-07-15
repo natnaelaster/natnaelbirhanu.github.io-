@@ -34,11 +34,11 @@
 			border-radius:50%;
 			margin-bottom:16px;
 			color:#fff;
-			display:block
+			display:block;
+			border: 2px solid rgb(255, 255, 255);
 		}
 		.col-75{
 			flex:5;
-			background:#fff;
 			padding:16px;
 			border-radius:0;
 			box-shadow:none;
@@ -48,7 +48,7 @@
 			display:grid;
 			grid-template-columns:repeat(auto-fit,minmax(100px,2fr));
 			gap:8px;
-			margin-top:30px
+			margin-top:10px
 		}
 		.card{
 			background:#f8fafc;
@@ -56,7 +56,8 @@
 			border-radius:12px;
 			padding:18px;
 			box-shadow:0 1px 4px rgba(15,23,42,.08);
-			min-height:280px;background-size:cover;
+			min-height:280px;
+			background-size:cover;
 			background-position:center;
 			position:relative;
 			overflow:hidden;
@@ -92,15 +93,10 @@
 		.card.cert1 p,
 		.card.cert2 p,
 		.card.cert3 p {
-			opacity: 0;
-			transform: translateY(8px);
-			transition: opacity .2s ease, transform .2s ease;
-		}
-		.card:hover .card-cert1 p,
-		.card:hover .card-cert2 p,
-		.card:hover .card-cert3 p {
 			opacity: 1;
-			transform: translateY(0);
+			transform: none;
+			transition: none;
+			color: #fff;
 		}
 		.card-actions{
 			display:flex;
@@ -118,7 +114,7 @@
 		}
 		.card-pdf-bg{
 			position:absolute;
-			inset:0;
+			inset:0px;
 			width:100%;
 			height:100%;
 			opacity:.22;
@@ -167,19 +163,69 @@
 		.cer_title{
 			margin-top: 10px;
 		}
-		.fas fa-envelope {
-			color: rgb(9, 123, 1);
-		}
+
 		.job-title{
+			font-style: extra-bold;
 			text-align: center;
-			background-color: rgb(255, 255, 255);
-			border: 1px solid rgb(9, 123, 1);
-			color: rgb(9, 123, 1);
+			background-color: rgb(9, 123, 1);
+			border: 1px solid rgb(255, 255, 255);
+			color: rgb(255, 255, 255);
 			padding: 5px;
-			border-radius: 10px;
-			width : 100%;
+			border-radius: 80px;
+			width : 200px;
+			height: 20px;
+			margin-bottom: 0px;
+			padding-bottom: 8px;
 		}
-		
+
+		.title-conta{
+			align-items: right;
+			display: flex; 
+			padding-left: 20px;
+		} 
+		.title-style{
+			width: 2px;
+			height: 20px;
+			background-color: rgb(255, 255, 255);
+			margin-left: 1px;
+		}
+		.job-desc-container{
+			padding-left: 20px;
+		}
+
+		.social-links{
+			display:flex;
+			flex-direction:row;
+			gap:16px;
+			border-color: rgb(9, 123, 1);
+			padding:10px;
+			border-radius:12px;
+			padding-top:0px;
+			justify-content:left;
+			width:100%;
+			max-width:350px;
+		}
+		.social-links a{
+			width:40px;
+			height:40px;
+			border-radius:50%;
+			background-color: rgb(9, 123, 1);
+			display:flex;
+			align-items:center;
+			justify-content:center;
+			margin:0;
+			text-decoration:none;
+			color:rgb(255, 255, 255);
+			font-size:24px;
+			transition:all .3s ease;
+		}
+		.social-links a:hover{
+			transform:scale(1.15) rotate(10deg);
+			box-shadow:0 6px 16px rgba(9, 123, 1, 0.4);
+		}
+		.social-links a i{
+			color:rgb(255, 255, 255);
+		}
 
 	</style>
 </head>
@@ -231,24 +277,24 @@
 			<div class="grid">
 				<div class="card cert1">
 					<object class="card-pdf-bg" data="assets/certificate1.pdf" type="application/pdf"></object>
-					<h3>Certificate 1</h3>
-					<p>Data analysis and visualization certification.</p>
+					<h3>Forage TATA Data Visualization</h3>
+					<p>Completion of interactive dashboard design and data storytelling using real business datasets.</p>
 					<div class="card-actions">
 						<a href="assets/Forage_TATA_Data_Visualization_Certificate.pdf" target="_blank" rel="noopener noreferrer" class="card-action-btn">View PDF</a>
 					</div>
 				</div>
 				<div class="card cert2">
 					<object class="card-pdf-bg" data="assets/certificate2.pdf" type="application/pdf"></object>
-					<h3>Certificate 2</h3>
-					<p>SQL and database analytics certification.</p>
+					<h3>Dollite SQL Analytics</h3>
+					<p>Hands-on certification in SQL query writing, database analytics, and report creation.</p>
 					<div class="card-actions">
 						<a href="assets/dollite_completion_certificate.pdf" target="_blank" rel="noopener noreferrer" class="card-action-btn">View PDF</a>
 					</div>
 				</div>
 				<div class="card cert3">
 					<object class="card-pdf-bg" data="assets/certificate3.pdf" type="application/pdf"></object>
-					<h3>Certificate 3</h3>
-					<p>Data Analysis Fendamentals by UDACITY</p>
+					<h3>Udacity Data Analysis Fundamentals</h3>
+					<p>Certified training in Python, pandas, data cleaning, and business insight generation.</p>
 					<div class="card-actions">
 						<a href="assets/udacity data analysis  certeficate.PDF" target="_blank" rel="noopener noreferrer" class="card-action-btn">View PDF</a>
 					</div>
@@ -256,19 +302,14 @@
 			</div>
 		</div>
 		<div class="col-25">
-			<img class="profile" src="\assets/naty_2.HEIC" alt="Profile">
-
-			<div class="contact-icon-div">                
-                <a href="mailto:natnaelaster42@gmail.com" class="contact-icon"><i class="fas fa-envelope"></i></a>
-                <a href="tel:+251984802077" class="contact-icon"><i class="fas fa-phone"></i></a>
-                <a href="https://www.linkedin.com/in/natnael-birhanu-9647b7363" class="contact-icon"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/natnaelaster" class="contact-icon"><i class="fab fa-github"></i></a>
-                <a href="https://public.tableau.com/app/profile/natnael.birhanu/vizzes" class="contact-icon"><i class="fas fa-chart-bar"></i></a>
-            </div>
-			<h2>Natnael Birhanu</h2> 
+			<img class="profile" src="assets/photo-7.jpg" alt="Profile">
+			 
 			<div class="job-title">
-			<h2>Data Analyst & Power BI Dashboard </h2>
-			<h2 alighn="center">Developer</h2>
+			<h2>NATNAEL BIRHANU</h2>
+			</div>
+			<div class="title-conta"> 
+			<div class="title-style"></div>
+			<div class="job-desc"><h2>Data Analyst & Power BI Developer </h2></div>
 			</div>
 			<p> Data analyst with a proven track record of turning real business</n> data into actionable insight across sales,</n> customer segmentation, product performance, inventory forecasting, healthcare cost prediction, and CRM analytics. I combine strong analytical thinking, hands-on Python and SQL experience, 
 				and clean presentation to help teams make smarter decisions.
@@ -278,6 +319,31 @@
 				Developed regression-based cost
 
             </p>
+
+			<div class="contact-icon-div">
+                <div class="social-media-logos">
+                    <h3>Connect with me</h3>
+                    
+					<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+					<div class="social-links">
+					<a href="https://github.com/natnaelaster/Daily-exercise" target="_blank" rel="noopener noreferrer" title="GitHub">
+					<i class="fa-brands fa-github"></i>
+					</a>
+					<a href="https://www.linkedin.com/in/natnael-birhanu-9647b7363" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+						<i class="fa-brands fa-linkedin"></i>
+					</a>
+					<a href="https://public.tableau.com/app/profile/natnael.birhanu/vizzes" target="_blank" rel="noopener noreferrer" title="Tableau Portfolio">
+						<i class="fa-solid fa-chart-line"></i>
+					</a>
+					<a href="mailto:natnaelaster42@gmail.com" title="Email Me">
+						<i class="fa-solid fa-envelope"></i>
+					</a>
+					<a href="tel:+251984802077" title="Call Me">
+						<i class="fa-solid fa-phone"></i>
+					</a>
+				</div>
+                </div>
+            </div>
 		</div>
 	</section>
 </body>
